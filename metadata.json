@@ -1,0 +1,6 @@
+{
+  "name": "Ocong Ku Store",
+  "description": "Toko online dan katalog streetwear lokal Ocong Ku Store dengan pembayaran QRIS, E-Wallet, dan Transfer Bank.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
